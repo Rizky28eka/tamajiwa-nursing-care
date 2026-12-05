@@ -114,4 +114,4 @@ flutter drive --driver=test_driver/integration_test.dart \
 ## Author
 
 **Rizky Eka Haryadi**  
-[GitHub](https://github.com/Rizky28eka) · [LinkedIn](https://www.linkedin.com/in/rizky28eka/) · [Portfolio](https://heyeka.vercel.app)
+[GitHub](https://github.com/Rizky28eka) · [LinkedIn](https://www.linkedin.com/in/rizky28eka/) · [Portfolio](https://heyeka.io)
